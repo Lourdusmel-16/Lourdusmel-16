@@ -1,4 +1,4 @@
-# Hi, I'm Lourdus 👋
+# Hi, I'm Lourdus ⚡
 
 Chemical Engineering student at **IIT (ISM) Dhanbad**, working where **machine learning meets chemical and thermal engineering**, and building toward **AI engineering**: taking models from notebooks to working, deployed systems.
 
@@ -6,7 +6,6 @@ Chemical Engineering student at **IIT (ISM) Dhanbad**, working where **machine l
 
 - 🔬 **Research:** ML for biomass pyrolysis, physics-informed neural networks (PINNs) for heat transfer, pool boiling for immersion cooling
 - 🛠️ **Currently building:** an end-to-end ML service (tests, MLflow, FastAPI, Docker, CI, deployment) and a RAG assistant over research papers
-- 📚 **Currently learning:** transformers and LLMs from scratch. Progress lives in [learning](https://github.com/Lourdusmel-16/learning)
 
 ## Projects
 
